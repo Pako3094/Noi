@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Un piccolo gioco per te ❤️</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(#ff9a9e, #fad0c4);
+      text-align: center;
+      padding: 40px;
+      color: #fff;
+    }
+    button {
+      padding: 15px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: #ff4d6d;
+      color: white;
+      margin-top: 20px;
+    }
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<h1>💖 Un piccolo gioco per te 💖</h1>
+<p id="text">Sei pronta a giocare?</p>
+
+<button onclick="next()">Inizia</button>
+
+<script>
+let step = 0;
+const texts = [
+  "Domanda 1: Ti ricordi quando ci siamo conosciuti?",
+  "Domanda 2: Sai quanto mi fai sorridere ogni giorno?",
+  "Domanda 3: Vuoi sapere un segreto?",
+  "❤️ Mi sono innamorato/a di te ❤️"
+];
+
+function next() {
+  step++;
+  if (step < texts.length) {
+    document.getElementById("text").innerText = texts[step];
+  } else {
+    document.body.innerHTML = "<h1>Ti amo 💕</h1><p>Volevo dirtelo in un modo speciale.</p>";
+  }
+}
+</script>
+
+</body>
+</html>
